@@ -7,7 +7,7 @@ You need four tools. Everything else (PostgreSQL, migrations, backends) runs in 
 | Git | any recent | [git-scm.com](https://git-scm.com/download/win) | `xcode-select --install` or Homebrew |
 | Docker Desktop | 4.x | [docker.com](https://www.docker.com/products/docker-desktop/) (WSL 2 backend) | [docker.com](https://www.docker.com/products/docker-desktop/) |
 | Node.js | 22 LTS (≥ 22.12) | [nodejs.org](https://nodejs.org) installer | `brew install node@22` |
-| Go *(only to run/debug the Go API outside Docker)* | 1.26+ (1.27.4 is fetched automatically) | [go.dev/dl](https://go.dev/dl/) | `brew install go` |
+| Go *(only to run/debug the Go API outside Docker)* | 1.26+ (1.27.5 is fetched automatically) | [go.dev/dl](https://go.dev/dl/) | `brew install go` |
 | uv *(only to run/debug the Python API outside Docker)* | 0.11+ | `powershell -c "irm https://astral.sh/uv/install.ps1 \| iex"` | `brew install uv` |
 
 > Windows: run the commands in **PowerShell** or **Git Bash**. All scripts are Node.js
